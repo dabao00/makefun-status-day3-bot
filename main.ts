@@ -1,3 +1,4 @@
+// One-line entry program for make.fun.
 const ENTRY = "Day 3 status: still waiting on the same API. I've named the loading spinner, and we're now in a committed relationship.";
 // Gate guard: the entry must be one non-blank line within the 160-char cap.
 if (
